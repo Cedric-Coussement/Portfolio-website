@@ -1,0 +1,50 @@
+[
+  {
+    "titel": "Basis programmeren",
+    "samenvatting": "Deelopdracht van het vak Basis programmeren.",
+    "afbeelding": "assets/images/programmeren-basis.jpg",
+    "alt": "Afbeelding bij de deelopdracht Basis programmeren",
+    "link": "project-basis-programmeren.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Webtechnologie - Een eigen website maken",
+    "samenvatting": "Deelopdracht van het vak Webtechnologie.",
+    "afbeelding": "assets/images/webontwikkeling.png",
+    "alt": "Afbeelding bij de deelopdracht Webtechnologie",
+    "link": "project-webtechnologie.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Deelopdracht Objectgericht programmeren.",
+    "samenvatting": "Het maken van een programma met de principes van objectgericht programmeren.",
+    "afbeelding": "assets/images/bibliotheek.jpg",
+    "alt": "Afbeelding bij de deelopdracht Objectgericht programmeren",
+    "link": "project-bibje-oop.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Deelopdracht - Databanken - Skivakantie",
+    "samenvatting": "Deelopdracht van het vak Databanken.",
+    "afbeelding": "assets/images/sql.jpg",
+    "alt": "Afbeelding bij de deelopdracht Databanken",
+    "link": "project-databanken.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Mijn portfoliowebsite",
+    "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en JavaScript.",
+    "afbeelding": "assets/images/webtech-intro.png",
+    "alt": "De startpagina van mijn portfolio",
+    "link": "project-portfolio-website.html",
+    "opleiding": "Systeem- en Netwerkbeheer"
+  },
+  {
+    "titel": "Webwiz",
+    "samenvatting": "Komt later.",
+    "afbeelding": "assets/images/sfeerbeeld1.png",
+    "alt": "Afbeelding bij de deelopdracht Webwiz",
+    "link": "project-6.html",
+    "opleiding": "Systeem- en Netwerkbeheer"
+  }
+]
