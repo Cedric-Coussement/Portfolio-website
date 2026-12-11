@@ -1,0 +1,21 @@
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: DeepSeekBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Sitemap: https://cedric-coussement.netlify.app/sitemap.xml
+
+# Ik laat zoekrobots toe, zodat recruiters me ook via AI-zoekfuncties kunnen vinden,
+# maar ik weer de trainingsrobots GPTBot, ClaudeBot, Google-Extended en DeepSeekBot.
+# Mijn teksten en projecten zijn mijn eigen werk en ik wil niet dat ze zonder mijn
+# toestemming dienen om AI-modellen te trainen.
+
